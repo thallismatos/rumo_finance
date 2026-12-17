@@ -1,0 +1,26 @@
+node_modules/
+Financeiro_V22.xlsx
+*.xlsx
+
+# Arquivos de ambiente e segredos
+.env
+.env.*
+!.env.example
+
+# Bancos de dados locais
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+npm-debug.log*
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Backups
+*.bak
+*.backup
